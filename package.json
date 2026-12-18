@@ -1,0 +1,12 @@
+{
+  "name": "professional-portfolio",
+  "private": true,
+  "workspaces": ["web", "api", "infra"],
+  "scripts": {
+    "dev": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "synth": "npm run synth -w infra",
+    "deploy": "npm run build -w web && npm run deploy -w infra"
+  }
+}
